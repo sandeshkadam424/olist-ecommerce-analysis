@@ -21,9 +21,9 @@ An end-to-end analysis of 96K Brazilian e-commerce orders from the Olist dataset
 - **Power BI:** two dashboard pages plus a category analysis page (`olist_dashboard.pbix`)
 
 ## Screenshots
-![Executive Overview](screenshots/executive_overview.png)
-![Delivery Performance](screenshots/delivery_performance.png)
-![Category Analysis](screenshots/category_analysis.png)
+![Executive Overview](executive_overview.png)
+![Delivery Performance](delivery_performance.png)
+![Category Analysis](category_analysis.png)
 
 ## Recommendations
 - Investigate delivery operations in AL and MA, where late rates are highest.
